@@ -7,4 +7,4 @@ Welcome to the hub for all news and updates regarding the FilmOptima Early Acces
 
 ## Release Notes
 ### Version 0.1.5 (2025-09-02)
-**Initial EAP Release:**
+**Initial EAP Release**
